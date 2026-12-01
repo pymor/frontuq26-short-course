@@ -1,0 +1,17 @@
+[project]
+name = "pymor-frontuq26"
+version = "0.1.0"
+description = "pyMOR tutorial presentation at FrontUQ 2026"
+readme = "README.md"
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "pymor==2026.1.*",
+    "slycot",
+    "matplotlib",
+    "ipympl",
+    "ipywidgets",
+    "jupyterlab",
+    "jupytext>=1.19.6",
+]

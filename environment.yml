@@ -1,0 +1,14 @@
+# Same versions as in pixi.toml.
+name: pymor-frontuq26
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.14
+  - pymor==2026.1.1
+  - slycot==0.7.0
+  - matplotlib-base==3.11.2
+  - ipympl==0.10.0
+  - ipywidgets==8.1.9
+  - jupyterlab==4.6.6
+  - jupytext==1.19.6
